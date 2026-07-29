@@ -10,6 +10,8 @@
 
 ![Внешний вид проекта](https://aelectrik.ru/wp-content/uploads/2026/07/esp-1024x920.webp)
 
+[корпус для ОЛЕД дисплея 1.3](https://ozon.ru/t/MnnYvhg)
+
 
 ---
 
